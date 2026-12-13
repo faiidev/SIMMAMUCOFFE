@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Mamu Coffe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <h2>Riwayat</h2>
+      <div class="hero"><small>Pendapatan</small>
+        <div class="big" id="total">Rp0</div>
+        <div class="stats">
+          <div><small>Transaksi</small><b id="jml">0</b></div>
+          <div><small>Item terjual</small><b id="item">0</b></div>
+        </div>
+      </div>
+      <div class="chips"><button data-f="1" class="on">Hari ini</button><button data-f="7">7 hari</button><button
+          data-f="bulan">Bulan ini</button><button data-f="semua">Semua</button></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="list" id="daftar"></div>
+    <dialog id="dStruk">
+      <div id="isiStruk"></div>
+      <form method="dialog"><button class="full">Selesai</button></form>
+    </dialog>
+  </main>
+  <nav>
+    <a href="../index.html">Beranda</a>
+    <a href="produk.html">Menu</a>
+    <a href="stok.html">Stok</a>
+    <a href="riwayat.html" class="on">Riwayat</a>
+    <a href="laporan.html">Laporan</a>
+  </nav>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/umum.js"></script>
+  <script src="../js/riwayat.js"></script>
+</body>
+
+</html>

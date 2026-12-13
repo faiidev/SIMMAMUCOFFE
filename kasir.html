@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Mamu Coffe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <div class="row"><a href="../index.html">← Kembali</a>
+        <h2>Transaksi Baru</h2><button id="kosongkan">Kosongkan</button>
+      </div>
+      <input id="cari" placeholder="Cari nama atau kode...">
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="grid" id="daftar"></div>
+    <button class="p row cartbar" id="lihat" hidden></button>
+    <dialog id="dKeranjang">
+      <h3>Keranjang</h3>
+      <div id="isiKeranjang"></div>
+      <div class="row">Subtotal <b id="subtotal"></b></div>
+      <label>Diskon (Rp)<input id="diskon" type="number" min="0" value="0"></label>
+      <button class="o" id="keBayar">Bayar</button>
+      <form method="dialog"><button class="full">Tutup</button></form>
+    </dialog>
+    <dialog id="dBayar">
+      <small>Total tagihan</small>
+      <div class="big" id="tagihan"></div>
+      <select id="metode">
+        <option>Tunai</option>
+        <option>QRIS</option>
+        <option>Transfer</option>
+      </select>
+      <div id="tunai">
+        <label>Uang diterima<input id="uang" type="number" min="0"></label>
+        <p>Kembalian: <b id="kembali">Rp0</b></p>
+      </div>
+      <button class="p" id="selesai">Selesaikan Transaksi</button>
+      <form method="dialog"><button class="full">Batal</button></form>
+    </dialog>
+    <dialog id="dStruk">
+      <div id="isiStruk"></div>
+      <form method="dialog"><button class="full">Selesai</button></form>
+    </dialog>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/umum.js"></script>
+  <script src="../js/kasir.js"></script>
+</body>
+
+</html>

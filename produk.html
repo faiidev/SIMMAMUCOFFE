@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Mamu Coffe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <h2>Menu</h2>
+      <input id="cari" placeholder="Cari nama atau kode...">
+      <div class="chips" id="kategori"></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="list" id="daftar"></div>
+    <button class="o float" id="tambah">+ Menu</button>
+    <dialog id="dForm">
+      <h3 id="judul">Tambah Menu</h3>
+      <form id="form">
+        <label>Nama<input name="nama" required></label>
+        <label>Kode<input name="sku" required></label>
+        <label>Kategori<input name="kategori" required></label>
+        <label>Satuan<input name="satuan" required></label>
+        <label>Harga jual<input name="harga" type="number" min="0" required></label>
+        <label>Stok<input name="stok" type="number" min="0" required></label>
+        <label>Stok minimum<input name="min_stok" type="number" min="0" required></label>
+        <button class="p full">Simpan menu</button>
+      </form>
+      <button id="hapus">Hapus menu</button>
+      <button id="batal">Batal</button>
+    </dialog>
+  </main>
+  <nav>
+    <a href="../index.html">Beranda</a>
+    <a href="produk.html" class="on">Menu</a>
+    <a href="stok.html">Stok</a>
+    <a href="riwayat.html">Riwayat</a>
+    <a href="laporan.html">Laporan</a>
+  </nav>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/umum.js"></script>
+  <script src="../js/produk.js"></script>
+</body>
+
+</html>
